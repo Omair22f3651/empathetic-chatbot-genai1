@@ -1,0 +1,12 @@
+# Virtual environment
+venv/
+env/
+.venv/
+
+# Python cache files
+__pycache__/
+*.pyc
+
+# Other temporary files
+.DS_Store
+*.log
